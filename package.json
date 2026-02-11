@@ -25,7 +25,7 @@
     "axios": "^1.6.2",
     "class-variance-authority": "^0.7.0",
     "clsx": "^2.0.0",
-    "constate": "^3.3.2",
+    "constate": "^3.3.3",
     "date-fns": "^2.30.0",
     "dayjs": "^1.11.10",
     "env-cmd": "^10.1.0",
